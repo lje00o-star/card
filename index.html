@@ -517,6 +517,19 @@ html, body {
   font-size: 12px;
   color: var(--ink-soft);
 }
+/* 공식 홈페이지 바로가기 카드 */
+.info-link-card.homepage-card {
+  background: linear-gradient(135deg, #FFFBF0 0%, #F6E9C9 100%);
+  border: 1px solid rgba(180, 138, 62, 0.55);
+  box-shadow: 0 8px 20px rgba(180, 138, 62, 0.14);
+}
+.info-link-card.homepage-card:active { background: #F1E3BE; }
+.info-link-card.homepage-card .info-link-title {
+  color: #6E4F16;
+  letter-spacing: -0.01em;
+}
+.info-link-card.homepage-card .info-link-sub { color: #7D5D22; }
+.info-link-card.homepage-card .chevron { color: #8A6A2C; }
 .chevron {
   font-size: 20px;
   color: var(--gold);
@@ -664,6 +677,15 @@ html, body {
       명함 보내기
     </button>
   </div>
+
+  <!-- 공식 홈페이지 바로가기 -->
+  <a class="info-link-card homepage-card" href="https://lje00o-star.github.io/Homepage/">
+    <div>
+      <div class="info-link-title">홈페이지 · 매물 접수</div>
+      <div class="info-link-sub">잠실 4대 단지 안내 · 온라인 매물 접수</div>
+    </div>
+    <span class="chevron">›</span>
+  </a>
 
   <a class="info-link-card" href="https://fin.land.naver.com/realtors/11aADilSNWO">
     <div>
